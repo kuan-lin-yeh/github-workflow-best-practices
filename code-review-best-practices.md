@@ -14,8 +14,9 @@ priorities; they say little about how a review pass is executed, and nothing her
 > link (per [doc-accuracy.md](https://github.com/kuan-lin-yeh/ai-docs-best-practices/blob/main/doc-accuracy.md)).
 
 This doc holds only externally sourced guidance (per [doc-accuracy.md §8](https://github.com/kuan-lin-yeh/ai-docs-best-practices/blob/main/doc-accuracy.md)).
-Reviewing a design or spec is covered by [`design-review-best-practices.md`](design-review-best-practices.md);
-writing the PR itself by [`github-pr-best-practices.md`](github-pr-best-practices.md).
+Reviewing a design or spec is covered by
+[`design-review-best-practices.md`](design-review-best-practices.md); writing the PR itself by
+[`github-pr-best-practices.md`](github-pr-best-practices.md).
 
 ---
 
@@ -45,7 +46,7 @@ orders the review surface; the most important item comes first:
 |---|---|
 | **Design** | "The most important thing to cover in a review is the overall design of the CL." The guide asks whether the pieces interact sensibly and whether the change belongs in this codebase at all. |
 | **Functionality** | Whether the change does what the author intended, and whether that is good for its users — end users and the developers who will use the code later. |
-| **Complexity** | ""Too complex" usually means **"can't be understood quickly by code readers."**" Over-engineering is part of it: "Encourage developers to solve the problem they know needs to be solved *now*, not the problem that the developer speculates *might* need to be solved in the future." |
+| **Complexity** | "Too complex" usually means **"can't be understood quickly by code readers."** Over-engineering is part of it: "Encourage developers to solve the problem they know needs to be solved *now*, not the problem that the developer speculates *might* need to be solved in the future." |
 | **Tests** | "Make sure that the tests in the CL are correct, sensible, and useful." "Will the tests actually fail when the code is broken?" |
 | **Naming** | A name should communicate what the item is or does without becoming hard to read. |
 | **Comments** | "Usually comments are useful when they **explain why** some code exists, and should not be explaining *what* some code is doing." |

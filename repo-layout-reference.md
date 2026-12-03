@@ -177,7 +177,7 @@ I.e. under Bazel the **package boundary is a directory with a build manifest**, 
 must not be shared between packages. (Observed: `angular/angular/packages/core/BUILD.bazel`.)
 
 Unity's own package-layout rule (`Runtime/`, `Editor/`, `Tests/`, `Documentation~/`, `Samples~/`
-inside each package) is covered in
+inside each package) is already covered with its sources in
 [`unity-project-structure.md`](https://github.com/kuan-lin-yeh/unity-best-practices/blob/main/unity-project-structure.md) and is not repeated here.
 
 ## B.2 Observed top-level layout

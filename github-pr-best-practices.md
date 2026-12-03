@@ -14,16 +14,20 @@ This doc holds only GitHub's externally-sourced guidance (per [doc-accuracy.md �
 
 ## 1. Official guidance — title, description, scope, self-review
 
-From GitHub's "Helping others review your changes":
+From GitHub's [Helping others review your changes](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/getting-started/helping-others-review-your-changes) (checked 2026-12-01):
 
-> "Aim to create small, focused pull requests that fulfill a single purpose."
+> *"Small, focused pull requests are easier to review and safer to merge."* — "Write small pull requests" ("When a change grows large, consider splitting it into smaller pull requests that each serve one purpose.")
 
-> "Write clear titles and descriptions for your pull requests so that reviewers can
-> quickly understand what the pull request does."
+> *"A clear title and description help reviewers understand the problem, the approach, and the result."* — "Provide context and guidance"
 
-> "Review, build, and test your own pull request before submitting it."
+> *"Reviewing your own pull request before asking others to review it helps you catch mistakes early."* — "Review your own pull request first" ("A self-review can include reading the diff, checking for accidental changes, and making sure relevant builds or tests have run.")
 
-> "Connect your pull request to relevant issues or project boards to show how your work fits into the larger project."
+> *"Connecting a pull request to issues or projects shows how the work fits into the larger project."* — "Link to related issues or projects"
+
+The same page also highlights two supporting practices:
+
+- **Review for security:** pay special attention when a PR changes dependencies, authentication, permissions, workflows, or code handling sensitive data; use dependency review and code scanning signals.
+- **Highlight status with labels:** use status labels so reviewers know whether a PR is ready for review, blocked, or still in progress.
 
 ## 2. What the description should contain
 

@@ -2,7 +2,7 @@
 
 Research date: 2026-07-23.
 
-This note distils external design-review and architecture-decision guidance. Repository-specific review mechanics belong in a separate local conventions document rather than in this best-practices note.
+This note distils external design-review and architecture-decision guidance. Repository-specific review mechanics belong in the adopting repository's own workflow conventions rather than in this best-practices note.
 
 ## Source Basis
 
@@ -83,7 +83,7 @@ future implementation safer, clearer, and less likely to need expensive reversal
 8. **Verification plan.** Ensure the design explains how implementation will prove the decision:
    which tests fail if the design invariant breaks, which manual/staging checks cover integration,
    and which claims intentionally remain residual risk.
-9. **Cross-document consistency.** Sweep the MR description, decision summary, diagrams,
+9. **Cross-document consistency.** Sweep the PR/MR description, decision summary, diagrams,
    behavioural sections, test plan, and related docs for stale wording or contradictory
    invariants.
 10. **Decision outcome.** End with one of: approved, approved with conditions, deferred pending
@@ -146,7 +146,7 @@ Useful comment shape:
 ```text
 Severity: Major — The decision summary says <claim>, but <section/source> defines <different
 claim>. That contradiction can lead implementation toward <concrete wrong outcome>. Please align
-the summary, MR description, and verification plan around <correct invariant>.
+the summary, PR/MR description, and verification plan around <correct invariant>.
 ```
 
 For design comments, the reviewer should prefer "this decision is underspecified because..."
@@ -155,7 +155,7 @@ an architectural rule, codebase fact, risk, or violated invariant.
 
 ## Applying This Guidance
 
-Repository-specific checks derived from this source basis (review pass structure, summary outcome,
-and GitHub review mechanics) belong in the adopting repository's own workflow conventions. This
-document stays limited to external principles so teams can distinguish external authority from
-project policy.
+Repository-specific checks derived from this source basis — the design/spec review pass, summary
+outcome, and GitHub review mechanics — belong in the adopting repository's own workflow conventions.
+This document stays limited to external principles so reviewers can distinguish external
+authority from project policy.
